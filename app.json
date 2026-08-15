@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Catálogo Mobile",
+    "slug": "catalogo-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#111827"
+    },
+    "android": {
+      "package": "com.exemplo.catalogomobile"
+    },
+    "ios": {
+      "bundleIdentifier": "com.exemplo.catalogomobile"
+    }
+  }
+}
